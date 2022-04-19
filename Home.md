@@ -1,6 +1,6 @@
 Welcome to the tp03-2022-dianapark411 wiki!
 
-DESARROLLO DEL PUNTO 5
+# ## DESARROLLO DEL PUNTO 5
 ¿Qué es una wiki?¿Para que suele usarse? Investigue, cómo usar la wiki del github. Cargue en la wiki de su repositorio todas las respuestas.
 
 Una wiki es una sección para agregar documentación en github. En ella se pueden compartir contenidos extensos sobre el proyecto que se esta desarrollando, instrucciones a seguir y explicaciones de como se diseñó entre otras cosas. A diferencia del README, que explica ideas generales del proyecto, la wiki puede ser mas extensa y añadir información extra. 
@@ -8,7 +8,7 @@ Una wiki es una sección para agregar documentación en github. En ella se puede
 Además se pueden ver las distintas versiones que se hicieron de la wiki de un proyecto, compararlas y recuperar cambios. 
 
 
-DESARROLLO DEL PUNTO 6
+# ## DESARROLLO DEL PUNTO 6
 En la Wiki de su repositorio: explique con sus propias palabras cuál es la diferencia entre memoria dinámica y estática. ¿Cuáles son las características de cada una? ¿En qué casos se debe usar cada una?
 
 
